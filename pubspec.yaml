@@ -1,19 +1,21 @@
 name: parasto_vpn
-description: Parasto VPN — static-VPN style client with country-grouped servers (Android real connection via flutter_v2ray, iOS demo mode).
-publish_to: "none"
+description: "Parasto VPN - static-server style VPN client (Android real connection via Xray, iOS demo UI)."
+publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.3.0 <4.0.0"
+  sdk: '>=3.3.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_v2ray: 1.0.10
-  shared_preferences: ^2.2.3
   http: ^1.2.2
+  shared_preferences: ^2.2.3
 
 dev_dependencies:
+  flutter_test:
+    sdk: flutter
   flutter_lints: ^4.0.0
 
 flutter:
